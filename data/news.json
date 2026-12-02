@@ -1,64 +1,4 @@
 {
-  "GOOGL": [
-    {
-      "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html",
-      "published": "2026-12-01T11:00:00Z"
-    },
-    {
-      "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/",
-      "published": "2026-12-01T10:35:02Z"
-    },
-    {
-      "title": "Warren Buffett's Successor, Greg Abel, Pared Down One Virtual Monopoly While Piling Into Another",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-successor-greg-abel-pared-down-one-virtual-monopoly-while-piling-into-another/",
-      "published": "2026-12-01T10:26:02Z"
-    }
-  ],
-  "MU": [
-    {
-      "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
-      "published": "2026-11-30T14:49:19Z"
-    },
-    {
-      "title": "Chip Stocks Now Trade Like “Car Dealerships.” That Could Be Good News for Nvidia Holders",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/chip-stocks-now-trade-like-car-dealerships-that-could-be-good-news-for-nvidia-holders?ref=yahoofinance&tlnk=yf-261201-w9xmxc66",
-      "published": "2026-12-01T09:08:16Z"
-    },
-    {
-      "title": "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nlst-stock-netlist-nasdaq-return-sparks-bullish-turn-among-retail-traders/cNP62XLR9od",
-      "published": "2026-12-01T07:37:54Z"
-    }
-  ],
-  "QCOM": [
-    {
-      "title": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-retail-investors-200959692.html",
-      "published": "2026-11-30T20:09:59Z"
-    },
-    {
-      "title": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
-      "publisher": "Barchart",
-      "link": "https://www.barchart.com/story/news/9062379/as-qualcomm-diversifies-revenue-leadership-stability-is-likely-to-support-growth",
-      "published": "2026-11-30T19:17:19Z"
-    },
-    {
-      "title": "Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-gains-ai-chip-191018837.html",
-      "published": "2026-11-30T19:10:18Z"
-    }
-  ],
   "SOXL": [
     {
       "title": "ETFs Pull In $24.8B as Investors Buy the Dip",
@@ -77,26 +17,6 @@
       "publisher": "BeInCrypto",
       "link": "https://beincrypto.com/leveraged-chip-fund-perps-crypto-exchanges/",
       "published": "2026-11-25T15:00:00Z"
-    }
-  ],
-  "TSLL": [
-    {
-      "title": "TSLL 2X Tesla ETF Is Down 50% in 2026: Can It Double to $20 from Here?",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/11/19/tsll-2x-tesla-etf-is-down-50-in-2026-can-it-double-to-20-from-here/",
-      "published": "2026-11-19T17:04:33Z"
-    },
-    {
-      "title": "ETF League Tables: Direxion Drops $95M",
-      "publisher": "etf.com",
-      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-direxion-drops-95m?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-      "published": "2026-08-28T21:00:31Z"
-    },
-    {
-      "title": "The $5 Billion Leveraged Tesla ETF That Doubles Every Move",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/etf/2026/08/05/the-5-billion-leveraged-tesla-etf-that-doubles-every-move/",
-      "published": "2026-08-05T10:13:14Z"
     }
   ]
 }
