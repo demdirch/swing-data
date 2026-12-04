@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T21:44+00:00",
+  "generated_utc": "2026-12-04T11:12+00:00",
   "last_bar": "2026-12-03",
   "watchlist": [
     "AAPL",
@@ -40,11 +40,12 @@
     "AGX"
   ],
   "universe_size": 473,
-  "loaded": 539,
+  "loaded": 538,
   "failed": [
-    "AES"
+    "AES",
+    "TECH"
   ],
-  "vix_term_ratio": 0.909,
+  "vix_term_ratio": 1.01,
   "rsp_spy_rs_1m": 2.32,
   "news_tickers": [
     "AMD",
