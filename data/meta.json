@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-04T11:12+00:00",
-  "last_bar": "2026-12-03",
+  "generated_utc": "2026-12-05T03:46+00:00",
+  "last_bar": "2026-12-04",
   "watchlist": [
     "AAPL",
     "GOOGL",
@@ -40,19 +40,28 @@
     "AGX"
   ],
   "universe_size": 473,
-  "loaded": 538,
+  "loaded": 537,
   "failed": [
     "AES",
-    "TECH"
+    "TECH",
+    "XME"
   ],
-  "vix_term_ratio": 1.01,
-  "rsp_spy_rs_1m": 2.32,
+  "vix_term_ratio": 0.961,
+  "rsp_spy_rs_1m": 3.46,
   "news_tickers": [
     "AMD",
+    "AVGO",
     "COIN",
-    "CRM",
+    "HOOD",
     "INTC",
     "MU",
-    "SOXL"
+    "NVDA",
+    "ORCL",
+    "QCOM",
+    "SMCI",
+    "SOFI",
+    "SOXL",
+    "TSLL",
+    "TSM"
   ]
 }
