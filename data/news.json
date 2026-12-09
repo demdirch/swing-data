@@ -1,202 +1,22 @@
 {
-  "AMD": [
+  "OKTA": [
     {
-      "title": "Why Cerebras is partnering with Nvidia",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-      "published": "2026-12-07T21:29:15Z"
-    },
-    {
-      "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-      "publisher": "BeInCrypto",
-      "link": "https://beincrypto.com/amd-stock-china-risk-nvidia/",
-      "published": "2026-12-08T05:04:00Z"
-    },
-    {
-      "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1",
-      "published": "2026-12-08T04:35:51Z"
-    }
-  ],
-  "COIN": [
-    {
-      "title": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing",
+      "title": "Okta (OKTA) Extends Identity Controls To Enterprise AI Agents",
       "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/blackrock-blk-joins-bitcoin-quantum-061019038.html",
-      "published": "2026-12-08T06:10:19Z"
+      "link": "https://finance.yahoo.com/technology/ai/articles/okta-okta-extends-identity-controls-054240070.html",
+      "published": "2026-12-09T05:42:40Z"
     },
     {
-      "title": "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/coinbase-cfo-calls-quantum-threat-a-y2-k-moment-for-banks-and-crypto-no-one-should-lose-sleep/cN50fEwR9uL",
-      "published": "2026-12-08T04:22:10Z"
-    },
-    {
-      "title": "Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal",
-      "publisher": "CryptoProwl",
-      "link": "https://www.cryptoprowl.com/releases/chainalysis-buys-ai-agent-payments-startup-gen-labs-in-reported-100-million-deal-8271",
-      "published": "2026-12-08T04:10:00Z"
-    }
-  ],
-  "INTC": [
-    {
-      "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html",
-      "published": "2026-12-07T16:20:29Z"
-    },
-    {
-      "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
-      "published": "2026-12-07T16:04:50Z"
-    },
-    {
-      "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-      "publisher": "Barrons.com",
-      "link": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
-      "published": "2026-12-07T21:27:00Z"
-    }
-  ],
-  "MU": [
-    {
-      "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-      "published": "2026-12-07T13:28:23Z"
-    },
-    {
-      "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/",
-      "published": "2026-12-08T05:43:02Z"
-    },
-    {
-      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "publisher": "Investor's Business Daily",
-      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
-      "published": "2026-12-08T04:16:20Z"
-    }
-  ],
-  "NVDA": [
-    {
-      "title": "Wall Street is sorting the AI trade by who can pay for it",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-      "published": "2026-12-07T22:22:10Z"
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo",
+      "published": "2026-12-09T04:05:55Z"
     },
     {
-      "title": "What Vance's call for stronger export controls could mean for open source AI",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
-      "published": "2026-12-07T21:40:54Z"
-    },
-    {
-      "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
-      "published": "2026-12-07T21:38:21Z"
-    }
-  ],
-  "SMCI": [
-    {
-      "title": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9",
-      "published": "2026-12-08T02:43:28Z"
-    },
-    {
-      "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/citi-just-cut-its-nvidia-target-to-190-from-240-it-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261207-w867vgr4",
-      "published": "2026-12-07T22:45:31Z"
-    },
-    {
-      "title": "It’s Another Ugly Day for Chip and Cloud Computing Stocks",
-      "publisher": "The Wall Street Journal",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/it-s-another-ugly-day-for-chip-and-cloud-computing-stocks-krjnfU3g0nMwI9q7FrIz?siteid=yhoof2&yptr=yahoo",
-      "published": "2026-12-07T19:17:57Z"
-    }
-  ],
-  "SOXL": [
-    {
-      "title": "Spotlight on 2 ETFs for Outsized Volume in Semiconductor Trading",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/spotlight-2-etfs-outsized-volume-115700722.html",
-      "published": "2026-12-03T11:57:00Z"
-    },
-    {
-      "title": "ETFs Pull In $24.8B as Investors Buy the Dip",
-      "publisher": "etf.com",
-      "link": "http://www.etf.com/sections/weekly-etf-flows/etfs-pull-248b-investors-buy-dip?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-      "published": "2026-11-30T23:25:53Z"
-    },
-    {
-      "title": "3 Leveraged ETFs Show How an 18% Chip Sell-Off Can Turn Into a Nearly 50% Loss",
-      "publisher": "MarketBeat",
-      "link": "https://www.marketbeat.com/articles/3-leveraged-etfs-show-how-an-18-chip-sell-off-can-turn-into-a-nearly-50-loss/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published": "2026-11-28T15:05:00Z"
-    }
-  ],
-  "TSLA": [
-    {
-      "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html",
-      "published": "2026-12-07T21:38:53Z"
-    },
-    {
-      "title": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html",
-      "published": "2026-12-07T19:10:42Z"
-    },
-    {
-      "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html",
-      "published": "2026-12-07T18:37:45Z"
-    }
-  ],
-  "TSLL": [
-    {
-      "title": "ETF League Tables: Direxion Sees $1B Outflows",
-      "publisher": "etf.com",
-      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-direxion-sees-1b-outflows?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-      "published": "2026-12-02T23:26:35Z"
-    },
-    {
-      "title": "TSLL 2X Tesla ETF Is Down 50% in 2026: Can It Double to $20 from Here?",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/11/19/tsll-2x-tesla-etf-is-down-50-in-2026-can-it-double-to-20-from-here/",
-      "published": "2026-11-19T17:04:33Z"
-    },
-    {
-      "title": "ETF League Tables: Direxion Drops $95M",
-      "publisher": "etf.com",
-      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-direxion-drops-95m?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-      "published": "2026-08-28T21:00:31Z"
-    }
-  ],
-  "TSM": [
-    {
-      "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
-      "published": "2026-12-08T00:50:19Z"
-    },
-    {
-      "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/citi-just-cut-its-nvidia-target-to-190-from-240-it-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261207-w867vgr4",
-      "published": "2026-12-07T22:45:31Z"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+      "title": "Why Okta Stock Rallied on Tuesday",
       "publisher": "Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/07/not-nvidia-not-broadcom-this-is-the-artificial-intelligence-ai-chip-stock-wall-street-is-underestimating-for-2027/",
-      "published": "2026-12-07T22:20:02Z"
+      "link": "https://www.fool.com/investing/2026/12/08/why-okta-stock-rallied-on-tuesday/",
+      "published": "2026-12-08T19:33:16Z"
     }
   ]
 }
