@@ -1,22 +1,202 @@
 {
-  "OKTA": [
+  "AGX": [
     {
-      "title": "Okta (OKTA) Extends Identity Controls To Enterprise AI Agents",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/okta-okta-extends-identity-controls-054240070.html",
-      "published": "2026-12-09T05:42:40Z"
-    },
-    {
-      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-      "publisher": "Investor's Business Daily",
-      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo",
-      "published": "2026-12-09T04:05:55Z"
-    },
-    {
-      "title": "Why Okta Stock Rallied on Tuesday",
+      "title": "Argan: 3 Key Takeaways for Long-Term Investors",
       "publisher": "Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/08/why-okta-stock-rallied-on-tuesday/",
-      "published": "2026-12-08T19:33:16Z"
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/06/argan-3-key-takeaways-for-long-term-investors/",
+      "published": "2026-12-06T22:55:38Z"
+    },
+    {
+      "title": "Argan (AGX) Q3 2027 Earnings Call Transcript",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/earnings/call-transcripts/2026/12/04/argan-agx-q3-2027-earnings-call-transcript/",
+      "published": "2026-12-04T15:28:28Z"
+    },
+    {
+      "title": "Argan Q3 Earnings Call Details the Timing of New Power Projects",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/energy/articles/argan-q3-earnings-call-details-140000680.html",
+      "published": "2026-12-04T14:00:00Z"
+    }
+  ],
+  "AMD": [
+    {
+      "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+      "publisher": "Stocktwits",
+      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds",
+      "published": "2026-12-10T06:50:35Z"
+    },
+    {
+      "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+      "publisher": "TheStreet",
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd",
+      "published": "2026-12-10T05:03:00Z"
+    },
+    {
+      "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
+      "published": "2026-12-09T20:50:01Z"
+    }
+  ],
+  "COIN": [
+    {
+      "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html",
+      "published": "2026-12-09T14:42:29Z"
+    },
+    {
+      "title": "“Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/10/trading-turds-charlie-munger-was-never-shy-about-bashing-bitcoin-calling-it-noxious-poison-will-the-latest-fed-hike-prove-munger-right-with-btc-already-about-60-below-its-record/",
+      "published": "2026-12-10T09:57:09Z"
+    },
+    {
+      "title": "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-drawn-industry-061520130.html",
+      "published": "2026-12-10T06:15:20Z"
+    }
+  ],
+  "CRM": [
+    {
+      "title": "Is Globant (GLOB) Undervalued Following Its New AI Services Launch?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/globant-glob-undervalued-following-ai-021516748.html",
+      "published": "2026-12-10T02:15:16Z"
+    },
+    {
+      "title": "Adobe Sinks 6% as Software Slides Before Q4 Earnings: Morgan Stanley Sees “Limited Catalysts”",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/adobe-sinks-6-as-software-slides-before-q4-earnings-morgan-stanley-sees-limited-catalysts?ref=yahoofinance&tlnk=yf-261209-r2fqrf6j",
+      "published": "2026-12-10T01:16:14Z"
+    },
+    {
+      "title": "Braze (BRZE) Stock Could Be Undervalued On Its 44% Run",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/braze-brze-stock-could-undervalued-011601205.html",
+      "published": "2026-12-10T01:16:01Z"
+    }
+  ],
+  "HOOD": [
+    {
+      "title": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-robinhood-061600234.html",
+      "published": "2026-12-10T06:16:00Z"
+    },
+    {
+      "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
+      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html",
+      "published": "2026-12-09T20:42:39Z"
+    },
+    {
+      "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+      "publisher": "TipRanks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html",
+      "published": "2026-12-09T20:35:53Z"
+    }
+  ],
+  "MU": [
+    {
+      "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html",
+      "published": "2026-12-10T10:07:25Z"
+    },
+    {
+      "title": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
+      "publisher": "Stocktwits",
+      "link": "https://stocktwits.com/news-articles/markets/equity/more-competition-for-mu-sndk-skhy-chinese-giant-ymtc-reportedly-plans-4-new-factories/cN5ZUJFR9xR",
+      "published": "2026-12-10T09:13:58Z"
+    },
+    {
+      "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html",
+      "published": "2026-12-10T05:25:00Z"
+    }
+  ],
+  "SMCI": [
+    {
+      "title": "How Nvidia's chips move across the world",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
+      "published": "2026-12-09T20:37:46Z"
+    },
+    {
+      "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+      "published": "2026-12-09T21:57:06Z"
+    },
+    {
+      "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+      "published": "2026-12-09T22:48:19Z"
+    }
+  ],
+  "SOXL": [
+    {
+      "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html",
+      "published": "2026-12-08T18:26:47Z"
+    },
+    {
+      "title": "Largest semiconductor ETFs by market cap",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/largest-semiconductor-etfs-market-cap-150429238.html",
+      "published": "2026-12-08T15:04:29Z"
+    },
+    {
+      "title": "Spotlight on 2 ETFs for Outsized Volume in Semiconductor Trading",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spotlight-2-etfs-outsized-volume-115700722.html",
+      "published": "2026-12-03T11:57:00Z"
+    }
+  ],
+  "TSLA": [
+    {
+      "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/",
+      "published": "2026-12-10T08:53:01Z"
+    },
+    {
+      "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+      "publisher": "Stocktwits",
+      "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU",
+      "published": "2026-12-10T07:42:36Z"
+    },
+    {
+      "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+      "publisher": "TheStreet",
+      "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal",
+      "published": "2026-12-10T05:03:00Z"
+    }
+  ],
+  "TSLL": [
+    {
+      "title": "ETF League Tables: Direxion Sees $1B Outflows",
+      "publisher": "etf.com",
+      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-direxion-sees-1b-outflows?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+      "published": "2026-12-02T23:26:35Z"
+    },
+    {
+      "title": "TSLL 2X Tesla ETF Is Down 50% in 2026: Can It Double to $20 from Here?",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/11/19/tsll-2x-tesla-etf-is-down-50-in-2026-can-it-double-to-20-from-here/",
+      "published": "2026-11-19T17:04:33Z"
+    },
+    {
+      "title": "ETF League Tables: Direxion Drops $95M",
+      "publisher": "etf.com",
+      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-direxion-drops-95m?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+      "published": "2026-08-28T21:00:31Z"
     }
   ]
 }
