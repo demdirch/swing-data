@@ -1,6 +1,12 @@
 {
   "AGX": [
     {
+      "title": "United Rentals Trades at a Premium: Is the Stock Worth Buying in 2027?",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/united-rentals-trades-premium-stock-141800597.html",
+      "published": "2026-12-11T14:18:00Z"
+    },
+    {
       "title": "Argan stock rises after buyback boost and dividend declaration",
       "publisher": "Investing.com",
       "link": "https://finance.yahoo.com/markets/stocks/articles/argan-stock-rises-buyback-boost-233252864.html",
@@ -11,235 +17,75 @@
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/legence-stock-slides-59-6-143100458.html",
       "published": "2026-12-10T14:31:00Z"
-    },
-    {
-      "title": "Argan: 3 Key Takeaways for Long-Term Investors",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/earnings/takeaways/2026/12/06/argan-3-key-takeaways-for-long-term-investors/",
-      "published": "2026-12-06T22:55:38Z"
     }
   ],
-  "AMD": [
+  "AVGO": [
     {
-      "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
-      "published": "2026-12-11T11:31:20Z"
+      "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj",
+      "published": "2026-12-12T10:05:39Z"
     },
     {
-      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-      "published": "2026-12-11T10:21:34Z"
+      "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+      "published": "2026-12-12T03:04:50Z"
     },
     {
-      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
-      "publisher": "Benzinga Private Markets",
-      "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-      "published": "2026-12-11T09:59:38Z"
-    }
-  ],
-  "CAT": [
-    {
-      "title": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales.",
-      "publisher": "Trefis",
-      "link": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11",
-      "published": "2026-12-11T11:00:40Z"
-    },
-    {
-      "title": "3 Undervalued Stocks To Own In December 2026",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-undervalued-stocks-own-december-021119399.html",
-      "published": "2026-12-11T02:11:19Z"
-    },
-    {
-      "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
-      "publisher": "Reuters",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html",
-      "published": "2026-12-10T22:45:40Z"
-    }
-  ],
-  "COIN": [
-    {
-      "title": "Coinbase sets Jan 19th deadline for quantum readiness",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/coinbase-sets-jan-19th-deadline-210000702.html",
-      "published": "2026-12-10T21:00:00Z"
-    },
-    {
-      "title": "Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-4-fed-warning-111111117.html",
-      "published": "2026-12-11T11:11:11Z"
-    },
-    {
-      "title": "Federal Staking Rule Sinks Washington’s $4 Million Case Against Coinbase",
-      "publisher": "Unchained",
-      "link": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/",
-      "published": "2026-12-11T09:30:12Z"
-    }
-  ],
-  "FCX": [
-    {
-      "title": "Will Grasberg Restart Change Freeport McMoRan Stock Narrative",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/grasberg-restart-change-freeport-mcmoran-101631195.html",
-      "published": "2026-12-11T10:16:31Z"
-    },
-    {
-      "title": "Freeport-McMoRan (FCX) Grasberg Restart Keeps Fair Value Debate Alive",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-grasberg-restart-081408555.html",
-      "published": "2026-12-11T08:14:08Z"
-    },
-    {
-      "title": "Freeport McMoRan (FCX) Stock May Be 43% Undervalued On Copper Rebound",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-stock-may-071303952.html",
-      "published": "2026-12-11T07:13:03Z"
-    }
-  ],
-  "HOOD": [
-    {
-      "title": "What Needs To Be True To Buy Robinhood Stock?",
-      "publisher": "Trefis",
-      "link": "https://www.trefis.com/stock/hood/articles/634003/what-needs-to-be-true-to-buy-robinhood-stock/2026-12-11",
-      "published": "2026-12-11T11:15:18Z"
-    },
-    {
-      "title": "Top 5 Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins",
+      "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
       "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-5-exchange-brokerage-financial-020339880.html",
-      "published": "2026-12-11T02:03:39Z"
-    },
-    {
-      "title": "HOOD Stock Declines Overnight: Robinhood Reports $362.9B In Total Platform Assets — Options, Crypto Volumes Fall",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-declines-overnight-robinhood-reports-362-9-b-in-total-platform-assets-options-crypto-volumes-fall/cN5FsNAR9Uf",
-      "published": "2026-12-11T01:14:44Z"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html",
+      "published": "2026-12-12T02:37:05Z"
     }
   ],
-  "INTC": [
+  "META": [
     {
-      "title": "What Is The Biggest Threat To Intel Stock?",
-      "publisher": "Trefis",
-      "link": "https://www.trefis.com/stock/intc/articles/634017/what-is-the-biggest-threat-to-intel-stock/2026-12-11",
-      "published": "2026-12-11T11:17:23Z"
+      "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+      "published": "2026-12-12T11:22:41Z"
     },
     {
-      "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
-      "published": "2026-12-11T11:13:51Z"
+      "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25",
+      "published": "2026-12-12T11:05:42Z"
     },
     {
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-      "published": "2026-12-10T17:52:29Z"
-    }
-  ],
-  "NVDA": [
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-      "published": "2026-12-11T09:18:20Z"
-    },
-    {
-      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
-      "published": "2026-12-11T11:00:00Z"
-    },
-    {
-      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-      "published": "2026-12-11T10:21:34Z"
-    }
-  ],
-  "PLTR": [
-    {
-      "title": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html",
-      "published": "2026-12-10T23:03:49Z"
-    },
-    {
-      "title": "Palantir CEO Alex Karp on AI's future",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html",
-      "published": "2026-12-10T22:10:45Z"
-    },
-    {
-      "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
-      "published": "2026-12-10T22:09:44Z"
-    }
-  ],
-  "QCOM": [
-    {
-      "title": "Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/memory-tightness-qualcomm-exec-sees-some-demand-reduction-next-year/cN58GiWR9Uw",
-      "published": "2026-12-11T06:46:18Z"
-    },
-    {
-      "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
+      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
       "publisher": "Motley Fool",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/",
-      "published": "2026-12-10T23:02:38Z"
-    },
-    {
-      "title": "Here's Why Qualcomm (QCOM) Fell More Than Broader Market",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-qualcomm-qcom-fell-214504567.html",
-      "published": "2026-12-10T21:45:04Z"
+      "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/",
+      "published": "2026-12-12T11:05:02Z"
     }
   ],
-  "SMCI": [
+  "MU": [
     {
-      "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
-      "published": "2026-12-10T18:55:06Z"
+      "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/citi-cut-its-lam-research-target-to-335-from-435-it-still-sees-88-upside?ref=yahoofinance&tlnk=yf-261212-j384mh9f",
+      "published": "2026-12-12T11:14:04Z"
     },
     {
-      "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
-      "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-linked-megaspeed-says-chinese-020710192.html",
-      "published": "2026-12-11T02:07:10Z"
+      "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/",
+      "published": "2026-12-12T06:20:02Z"
     },
     {
-      "title": "Super Micro Computer Sees AI Boom Extending Beyond 2027, Backs $72 Billion Revenue Outlook",
-      "publisher": "MarketBeat",
-      "link": "https://www.marketbeat.com/instant-alerts/event-super-micro-computer-sees-ai-boom-extending-beyond-2027-backs-72-billion-revenue-outlook-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published": "2026-12-10T23:12:16Z"
-    }
-  ],
-  "SOFI": [
-    {
-      "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG",
-      "published": "2026-12-11T08:50:45Z"
-    },
-    {
-      "title": "SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un",
-      "published": "2026-12-11T03:49:45Z"
-    },
-    {
-      "title": "Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/10/does-extreme-fear-really-signal-a-bitcoin-bottom-history-says-otherwise/",
-      "published": "2026-12-10T22:17:12Z"
+      "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q",
+      "published": "2026-12-12T04:19:33Z"
     }
   ],
   "SOXL": [
+    {
+      "title": "Kash Patel’s Triple-Leveraged Chip ETF Buy Landed On Trump’s Tariff Pause Day, FBI Says He ‘Is Fully Compliant’",
+      "publisher": "Benzinga",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kash-patel-triple-leveraged-chip-120009391.html",
+      "published": "2026-12-11T12:00:09Z"
+    },
     {
       "title": "What is inside the ETF that the FBI Director bet big on?",
       "publisher": "Investing.com",
@@ -251,32 +97,26 @@
       "publisher": "24/7 Wall St.",
       "link": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/",
       "published": "2026-12-10T12:07:40Z"
-    },
-    {
-      "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html",
-      "published": "2026-12-08T18:26:47Z"
     }
   ],
-  "TSM": [
+  "XOM": [
     {
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-      "published": "2026-12-10T17:52:29Z"
+      "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
+      "publisher": "Barrons.com",
+      "link": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo",
+      "published": "2026-12-11T22:26:00Z"
     },
     {
-      "title": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm",
-      "published": "2026-12-11T10:05:20Z"
+      "title": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-could-trade-201937258.html",
+      "published": "2026-12-11T20:19:37Z"
     },
     {
-      "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/",
-      "published": "2026-12-11T09:15:02Z"
+      "title": "Netanyahu’s Ouster Sends Oil Prices Tumbling—and a Warning for Energy Stocks",
+      "publisher": "Barrons.com",
+      "link": "https://www.barrons.com/articles/chevron-stock-exxon-oil-prices-e29904c6?siteid=yhoof2&yptr=yahoo",
+      "published": "2026-12-11T18:01:00Z"
     }
   ]
 }
