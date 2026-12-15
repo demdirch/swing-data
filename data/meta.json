@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-12T11:57+00:00",
-  "last_bar": "2026-12-11",
+  "generated_utc": "2026-12-15T16:10+00:00",
+  "last_bar": "2026-12-15",
   "watchlist": [
     "AAPL",
     "GOOGL",
@@ -42,14 +42,11 @@
   "universe_size": 473,
   "loaded": 540,
   "failed": [],
-  "vix_term_ratio": 0.96,
-  "rsp_spy_rs_1m": 2.35,
+  "vix_term_ratio": 0.985,
+  "rsp_spy_rs_1m": 2.39,
   "news_tickers": [
-    "AGX",
-    "AVGO",
-    "META",
     "MU",
-    "SOXL",
-    "XOM"
+    "ORCL",
+    "SOXL"
   ]
 }
