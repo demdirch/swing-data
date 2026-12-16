@@ -1,42 +1,102 @@
 {
-  "MU": [
+  "FCX": [
     {
-      "title": "S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up",
-      "publisher": "Reuters",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-      "published": "2026-12-15T15:45:33Z"
+      "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-sees-more-215004121.html",
+      "published": "2026-12-15T21:50:04Z"
     },
     {
-      "title": "David Tepper Buys Lam Research as Druckenmiller Exits—One Billionaire Sees a Chip Trap",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/15/david-tepper-buys-lam-research-as-druckenmiller-exits-one-billionaire-sees-a-chip-trap/",
-      "published": "2026-12-15T15:45:04Z"
+      "title": "Copper Just Had Its Worst Month Since 2011. Is Freeport-McMoRan (FCX) a Bargain?",
+      "publisher": "Insider Monkey",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/copper-just-had-worst-month-212052940.html",
+      "published": "2026-12-15T21:20:52Z"
     },
     {
-      "title": "Stocks to Watch: Oracle, Anthropic, Strategy",
-      "publisher": "The Wall Street Journal",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/stocks-to-watch-oracle-astrazeneca-strategy-x8UsdGHsFBkcU5BgvwKR?siteid=yhoof2&yptr=yahoo",
-      "published": "2026-12-15T14:55:33Z"
+      "title": "Morgan Stanley Sees Up to 44% Upside in 2 Metals Stocks",
+      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/morgan-stanley-sees-44-upside-162802799.html",
+      "published": "2026-12-15T16:28:02Z"
     }
   ],
-  "ORCL": [
+  "INCY": [
     {
-      "title": "Oracle stock jumps after beat on earnings and revenue",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html",
-      "published": "2026-12-14T21:07:29Z"
+      "title": "Did Phase 1 Blood Cancer Data Just Shift Incyte (INCY) Investment Narrative?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/healthcare/articles/did-phase-1-blood-cancer-031305514.html",
+      "published": "2026-12-16T03:13:05Z"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq comeback fizzles as bitcoin drops, Oracle stock rises",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
-      "published": "2026-12-15T09:30:33Z"
+      "title": "Incyte (INCY) Stock Gets Fair Value Bump After Pipeline Progress And Analyst Target Changes",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-stock-gets-fair-020657603.html",
+      "published": "2026-12-16T02:06:57Z"
     },
     {
-      "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/technology/article/oracles-data-center-secret-70-of-new-ai-capacity-came-from-outside-its-biggest-sites-152815773.html",
-      "published": "2026-12-15T15:28:15Z"
+      "title": "Incyte (INCY) Could Be 13% Undervalued As INCA033989 Data Lifts Pipeline Hopes",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-could-13-undervalued-011115658.html",
+      "published": "2026-12-16T01:11:15Z"
+    }
+  ],
+  "INTC": [
+    {
+      "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+      "publisher": "Stocktwits",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
+      "published": "2026-12-16T07:44:36Z"
+    },
+    {
+      "title": "What Intel Doubters Overlooked",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-doubters-overlooked-071017838.html",
+      "published": "2026-12-16T07:10:17Z"
+    },
+    {
+      "title": "He Finds Hedge Funds Buried in the Default Fund of His $1.1 Million 401(k) and Takes His Employer to Court Over Missed Returns. The Supreme Court Decides by June Whether Cases Like His Even Get Heard",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/personal-finance/2026/12/15/he-finds-hedge-funds-buried-in-the-default-fund-of-his-1-1-million-401k-and-takes-his-employer-to-court-over-missed-returns-the-supreme-court-decides-by-june-whether-cases-like-his-even-get-heard/",
+      "published": "2026-12-15T20:11:10Z"
+    }
+  ],
+  "META": [
+    {
+      "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
+      "published": "2026-12-16T07:50:00Z"
+    },
+    {
+      "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+      "publisher": "Reuters",
+      "link": "https://ca.finance.yahoo.com/news/meta-launches-muse-ai-agent-053501151.html",
+      "published": "2026-12-16T05:40:08Z"
+    },
+    {
+      "title": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
+      "publisher": "TheStreet",
+      "link": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg",
+      "published": "2026-12-16T03:03:00Z"
+    }
+  ],
+  "QCOM": [
+    {
+      "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+      "publisher": "Benzinga",
+      "link": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html",
+      "published": "2026-12-16T01:30:04Z"
+    },
+    {
+      "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/musk-wants-starlink-to-be-a-major-mobile-provider-thats-good-news-for-qualcomm?ref=yahoofinance&tlnk=yf-261215-75m8cxq2",
+      "published": "2026-12-15T21:10:12Z"
+    },
+    {
+      "title": "Qualcomm Stock Hits Its Lowest Since July",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/",
+      "published": "2026-12-15T17:13:22Z"
     }
   ],
   "SOXL": [
@@ -57,6 +117,26 @@
       "publisher": "24/7 Wall St.",
       "link": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/",
       "published": "2026-12-10T12:07:40Z"
+    }
+  ],
+  "TSLL": [
+    {
+      "title": "TSLY Pays Weekly and TSLL Doubles Tesla’s Daily Moves. Each Hides a Catch.",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/etf/2026/12/10/tsly-pays-weekly-and-tsll-doubles-teslas-daily-moves-each-hides-a-catch/",
+      "published": "2026-12-10T14:38:25Z"
+    },
+    {
+      "title": "ETF League Tables: Direxion Sees $1B Outflows",
+      "publisher": "etf.com",
+      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-direxion-sees-1b-outflows?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+      "published": "2026-12-02T23:26:35Z"
+    },
+    {
+      "title": "TSLL 2X Tesla ETF Is Down 50% in 2026: Can It Double to $20 from Here?",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/11/19/tsll-2x-tesla-etf-is-down-50-in-2026-can-it-double-to-20-from-here/",
+      "published": "2026-11-19T17:04:33Z"
     }
   ]
 }

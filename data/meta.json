@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-15T16:10+00:00",
-  "last_bar": "2026-12-15",
+  "generated_utc": "2026-12-16T09:57+00:00",
+  "last_bar": "2026-12-14",
   "watchlist": [
     "AAPL",
     "GOOGL",
@@ -42,11 +42,15 @@
   "universe_size": 473,
   "loaded": 540,
   "failed": [],
-  "vix_term_ratio": 0.985,
-  "rsp_spy_rs_1m": 2.39,
+  "vix_term_ratio": 0.965,
+  "rsp_spy_rs_1m": 3.13,
   "news_tickers": [
-    "MU",
-    "ORCL",
-    "SOXL"
+    "FCX",
+    "INCY",
+    "INTC",
+    "META",
+    "QCOM",
+    "SOXL",
+    "TSLL"
   ]
 }
