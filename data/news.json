@@ -1,102 +1,182 @@
 {
-  "FCX": [
+  "A": [
     {
-      "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-sees-more-215004121.html",
-      "published": "2026-12-15T21:50:04Z"
+      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "publisher": "Investor's Business Daily",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+      "published": "2026-12-17T02:26:24Z"
     },
     {
-      "title": "Copper Just Had Its Worst Month Since 2011. Is Freeport-McMoRan (FCX) a Bargain?",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/copper-just-had-worst-month-212052940.html",
-      "published": "2026-12-15T21:20:52Z"
+      "title": "Thermo Fisher, Other Life Science Tools Companies' Recovery Gains Traction in 2026, BofA Securities Says",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-other-life-science-161124408.html",
+      "published": "2026-12-15T16:11:24Z"
     },
     {
-      "title": "Morgan Stanley Sees Up to 44% Upside in 2 Metals Stocks",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/morgan-stanley-sees-44-upside-162802799.html",
-      "published": "2026-12-15T16:28:02Z"
+      "title": "Agilent (A) Stock Could Be 45% Above Fair Value Following Thailand Center Launch",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/agilent-stock-could-45-above-111518534.html",
+      "published": "2026-12-10T11:15:18Z"
     }
   ],
-  "INCY": [
+  "AGX": [
     {
-      "title": "Did Phase 1 Blood Cancer Data Just Shift Incyte (INCY) Investment Narrative?",
+      "title": "3 Quality Stocks With ROE Near 40%",
       "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/healthcare/articles/did-phase-1-blood-cancer-031305514.html",
-      "published": "2026-12-16T03:13:05Z"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-quality-stocks-roe-near-160626993.html",
+      "published": "2026-12-13T16:06:26Z"
     },
     {
-      "title": "Incyte (INCY) Stock Gets Fair Value Bump After Pipeline Progress And Analyst Target Changes",
+      "title": "Argan And 2 AI Power Stocks To Watch",
       "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-stock-gets-fair-020657603.html",
-      "published": "2026-12-16T02:06:57Z"
+      "link": "https://finance.yahoo.com/technology/ai/articles/argan-2-ai-power-stocks-140646123.html",
+      "published": "2026-12-13T14:06:46Z"
     },
     {
-      "title": "Incyte (INCY) Could Be 13% Undervalued As INCA033989 Data Lifts Pipeline Hopes",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-could-13-undervalued-011115658.html",
-      "published": "2026-12-16T01:11:15Z"
+      "title": "United Rentals Trades at a Premium: Is the Stock Worth Buying in 2027?",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/united-rentals-trades-premium-stock-141800597.html",
+      "published": "2026-12-11T14:18:00Z"
+    }
+  ],
+  "AMD": [
+    {
+      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/",
+      "published": "2026-12-16T22:16:53Z"
+    },
+    {
+      "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+      "published": "2026-12-16T22:15:36Z"
+    },
+    {
+      "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
+      "publisher": "The Wall Street Journal",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+      "published": "2026-12-16T21:46:01Z"
+    }
+  ],
+  "ANET": [
+    {
+      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "publisher": "Investor's Business Daily",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+      "published": "2026-12-17T02:26:24Z"
+    },
+    {
+      "title": "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/cathie-wood-just-sold-8-million-of-meta?ref=yahoofinance&tlnk=yf-261216-jq7r4cr8",
+      "published": "2026-12-16T23:20:29Z"
+    },
+    {
+      "title": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59",
+      "published": "2026-12-16T22:21:24Z"
+    }
+  ],
+  "COIN": [
+    {
+      "title": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html",
+      "published": "2026-12-16T16:18:43Z"
+    },
+    {
+      "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/",
+      "published": "2026-12-17T01:29:53Z"
+    },
+    {
+      "title": "HOOD Stock Adds 1%: Robinhood Applies For National Banking Trust License",
+      "publisher": "Stocktwits",
+      "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-adds-1-robinhood-applies-for-national-banking-trust-license/cNdGFJqRacT",
+      "published": "2026-12-16T22:25:43Z"
     }
   ],
   "INTC": [
     {
-      "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
-      "published": "2026-12-16T07:44:36Z"
+      "title": "US stocks rally, powered by tech shares",
+      "publisher": "Reuters",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+      "published": "2026-12-16T21:24:23Z"
     },
     {
-      "title": "What Intel Doubters Overlooked",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-doubters-overlooked-071017838.html",
-      "published": "2026-12-16T07:10:17Z"
+      "title": "Tech Stocks Bounce Back",
+      "publisher": "The Wall Street Journal",
+      "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
+      "published": "2026-12-16T21:13:00Z"
     },
     {
-      "title": "He Finds Hedge Funds Buried in the Default Fund of His $1.1 Million 401(k) and Takes His Employer to Court Over Missed Returns. The Supreme Court Decides by June Whether Cases Like His Even Get Heard",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/personal-finance/2026/12/15/he-finds-hedge-funds-buried-in-the-default-fund-of-his-1-1-million-401k-and-takes-his-employer-to-court-over-missed-returns-the-supreme-court-decides-by-june-whether-cases-like-his-even-get-heard/",
-      "published": "2026-12-15T20:11:10Z"
+      "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+      "published": "2026-12-16T13:45:37Z"
     }
   ],
-  "META": [
+  "MU": [
     {
-      "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
-      "published": "2026-12-16T07:50:00Z"
+      "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html",
+      "published": "2026-12-16T18:06:52Z"
     },
     {
-      "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-      "publisher": "Reuters",
-      "link": "https://ca.finance.yahoo.com/news/meta-launches-muse-ai-agent-053501151.html",
-      "published": "2026-12-16T05:40:08Z"
+      "title": "What the latest VIX spike may be trying to tell investors",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
+      "published": "2026-12-16T17:58:31Z"
     },
     {
-      "title": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
-      "publisher": "TheStreet",
-      "link": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg",
-      "published": "2026-12-16T03:03:00Z"
+      "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html",
+      "published": "2026-12-16T17:26:36Z"
     }
   ],
   "QCOM": [
     {
-      "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
-      "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html",
-      "published": "2026-12-16T01:30:04Z"
+      "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html",
+      "published": "2026-12-17T00:17:39Z"
     },
     {
-      "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
+      "title": "Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028",
       "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/musk-wants-starlink-to-be-a-major-mobile-provider-thats-good-news-for-qualcomm?ref=yahoofinance&tlnk=yf-261215-75m8cxq2",
-      "published": "2026-12-15T21:10:12Z"
+      "link": "https://www.tikr.com/blog/apple-commits-8-5-billion-to-micron-memory-running-past-2030-the-bear-case-needed-prices-to-fall-in-2028?ref=yahoofinance&tlnk=yf-261216-grrgj84f",
+      "published": "2026-12-16T20:44:30Z"
     },
     {
-      "title": "Qualcomm Stock Hits Its Lowest Since July",
+      "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
       "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/",
-      "published": "2026-12-15T17:13:22Z"
+      "link": "https://247wallst.com/investing/2026/12/16/qualcomm-could-be-the-sleeper-ai-winner-nobody-saw-coming/",
+      "published": "2026-12-16T18:06:48Z"
+    }
+  ],
+  "SMCI": [
+    {
+      "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "publisher": "The Wall Street Journal",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?siteid=yhoof2&yptr=yahoo",
+      "published": "2026-12-16T21:41:00Z"
+    },
+    {
+      "title": "Forget Nvidia: Super Micro Has More to Lose From Bloomberg’s Report on an Alibaba Executive’s Firm",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-to-lose-from-bloombergs-report-on-an-alibaba-executives-firm?ref=yahoofinance&tlnk=yf-261216-9j9jpjh4",
+      "published": "2026-12-16T18:36:21Z"
+    },
+    {
+      "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/super-micro-soars-7-dell-up-5-as-jabil-sees-ai-revenue-up-an-impressive-92?ref=yahoofinance&tlnk=yf-261216-qc4gp656",
+      "published": "2026-12-16T15:08:48Z"
     }
   ],
   "SOXL": [
@@ -119,24 +199,44 @@
       "published": "2026-12-10T12:07:40Z"
     }
   ],
-  "TSLL": [
+  "TSM": [
     {
-      "title": "TSLY Pays Weekly and TSLL Doubles Tesla’s Daily Moves. Each Hides a Catch.",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/etf/2026/12/10/tsly-pays-weekly-and-tsll-doubles-teslas-daily-moves-each-hides-a-catch/",
-      "published": "2026-12-10T14:38:25Z"
+      "title": "TSMC to build $22.6 billion chip-making campus in Texas",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/tsmc-to-build-226-billion-chip-making-campus-in-texas-150715381.html",
+      "published": "2026-12-16T15:07:15Z"
     },
     {
-      "title": "ETF League Tables: Direxion Sees $1B Outflows",
-      "publisher": "etf.com",
-      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-direxion-sees-1b-outflows?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-      "published": "2026-12-02T23:26:35Z"
+      "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/16/here-s-where-i-think-taiwan-semiconductor-stock-will-be-in-3-years/",
+      "published": "2026-12-17T00:52:02Z"
     },
     {
-      "title": "TSLL 2X Tesla ETF Is Down 50% in 2026: Can It Double to $20 from Here?",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/11/19/tsll-2x-tesla-etf-is-down-50-in-2026-can-it-double-to-20-from-here/",
-      "published": "2026-11-19T17:04:33Z"
+      "title": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-taiwan-semiconductor?ref=yahoofinance&tlnk=yf-261216-3m2f5mp3",
+      "published": "2026-12-16T23:51:04Z"
+    }
+  ],
+  "WAT": [
+    {
+      "title": "5 Spin-Off Stocks Hedge Funds Love for This Hidden Value Trick",
+      "publisher": "Insider Monkey",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-spin-off-stocks-hedge-214250969.html",
+      "published": "2026-12-15T21:42:50Z"
+    },
+    {
+      "title": "Is Waters Stock Still The Business You Bought?",
+      "publisher": "Trefis",
+      "link": "https://www.trefis.com/stock/wat/articles/634961/is-waters-stock-still-the-business-you-bought/2026-12-15",
+      "published": "2026-12-15T12:38:27Z"
+    },
+    {
+      "title": "Goldman Sachs’ top tools sector picks heading into 2027",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-tools-sector-194324138.html",
+      "published": "2026-12-11T19:43:24Z"
     }
   ]
 }
