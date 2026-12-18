@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T02:42+00:00",
+  "generated_utc": "2026-12-18T01:40+00:00",
   "last_bar": "2026-12-16",
   "watchlist": [
     "AAPL",
@@ -40,11 +40,9 @@
     "AGX"
   ],
   "universe_size": 473,
-  "loaded": 539,
-  "failed": [
-    "XLF"
-  ],
-  "vix_term_ratio": 0.97,
+  "loaded": 540,
+  "failed": [],
+  "vix_term_ratio": 0.926,
   "rsp_spy_rs_1m": 1.37,
   "news_tickers": [
     "A",
