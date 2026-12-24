@@ -1,42 +1,62 @@
 {
-  "AGX": [
+  "NVDA": [
     {
-      "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
-      "publisher": "TipRanks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html",
-      "published": "2026-12-22T19:04:46Z"
+      "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
+      "published": "2026-12-23T18:44:29Z"
     },
     {
-      "title": "Argan (AGX) Stock May Be 30% Overvalued On Buyback News",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/argan-agx-stock-may-30-170722072.html",
-      "published": "2026-12-20T17:07:22Z"
+      "title": "Which cheap chip stocks are winning out",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
+      "published": "2026-12-23T18:15:22Z"
     },
     {
-      "title": "3 Quality Stocks With ROE Near 40%",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-quality-stocks-roe-near-160626993.html",
-      "published": "2026-12-13T16:06:26Z"
+      "title": "Why Jensen Huang's apology tour doesn't matter",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
+      "published": "2026-12-23T17:57:03Z"
     }
   ],
-  "FOX": [
+  "SMCI": [
     {
-      "title": "Why Are Investors Paying A Premium For TKO Stock?",
-      "publisher": "Trefis",
-      "link": "https://www.trefis.com/stock/tko/articles/637540/why-are-investors-paying-a-premium-for-tko-stock/2026-12-22",
-      "published": "2026-12-22T23:07:27Z"
+      "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
+      "publisher": "InvestorsHub",
+      "link": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group",
+      "published": "2026-12-23T23:40:45Z"
     },
     {
-      "title": "Is News Corporation Stock Underperforming the Nasdaq?",
-      "publisher": "Barchart",
-      "link": "https://www.barchart.com/story/news/9391797/is-news-corporation-stock-underperforming-the-nasdaq",
-      "published": "2026-12-22T11:22:11Z"
+      "title": "Supermicro (SMCI) Stock Trades Below Fair Value As AI Doubts Linger",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/supermicro-smci-stock-trades-below-220930433.html",
+      "published": "2026-12-23T22:09:30Z"
     },
     {
-      "title": "Is Fox Corporation Stock Underperforming the Nasdaq?",
-      "publisher": "Barchart",
-      "link": "https://www.barchart.com/story/news/9377642/is-fox-corporation-stock-underperforming-the-nasdaq",
-      "published": "2026-12-21T12:55:30Z"
+      "title": "Musk Said Colossus 2 Would Double “Within ~30 Days.” The Deadline Is Jan. 5, and Power Is the Catch",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/musk-said-colossus-2-would-double-within-30-days-the-deadline-is-jan-5-and-power-is-the-catch?ref=yahoofinance&tlnk=yf-261223-m4x44mq3",
+      "published": "2026-12-23T21:50:18Z"
+    }
+  ],
+  "SOXL": [
+    {
+      "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/",
+      "published": "2026-12-21T17:30:00Z"
+    },
+    {
+      "title": "Binance opens USDC-settled gold, silver and chip-stock perps with up to 100x leverage",
+      "publisher": "99bitcoins",
+      "link": "https://99bitcoins.com/news/binance-usdc-tradfi-perps-gold-silver-100x/",
+      "published": "2026-12-21T09:48:09Z"
+    },
+    {
+      "title": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2-semiconductor-etfs-watch-outsized-151700016.html",
+      "published": "2026-12-17T15:17:00Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T02:46+00:00",
-  "last_bar": "2026-12-21",
+  "generated_utc": "2026-12-24T02:53+00:00",
+  "last_bar": "2026-12-23",
   "watchlist": [
     "AAPL",
     "GOOGL",
@@ -42,10 +42,11 @@
   "universe_size": 473,
   "loaded": 540,
   "failed": [],
-  "vix_term_ratio": 0.862,
-  "rsp_spy_rs_1m": -0.64,
+  "vix_term_ratio": 0.818,
+  "rsp_spy_rs_1m": -0.11,
   "news_tickers": [
-    "AGX",
-    "FOX"
+    "NVDA",
+    "SMCI",
+    "SOXL"
   ]
 }
