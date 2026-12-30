@@ -1,22 +1,42 @@
 {
-  "AGX": [
+  "MU": [
     {
-      "title": "FSLR, CLF, AGX, CCL, SPHR Stocks Among Goldman Sachs’ Top Picks For 2027",
-      "publisher": "Stocktwits",
-      "link": "https://stocktwits.com/news-articles/markets/equity/fslr-clf-agx-ccl-sphr-stocks-among-goldman-sachs-top-picks-for-2027/cNdM9yvRa9c",
-      "published": "2026-12-28T05:32:05Z"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+      "published": "2026-12-29T12:39:17Z"
     },
     {
-      "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
-      "publisher": "TipRanks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html",
-      "published": "2026-12-22T19:04:46Z"
+      "title": "The biggest stock winners of 2026",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
+      "published": "2026-12-29T14:09:32Z"
     },
     {
-      "title": "Argan (AGX) Stock May Be 30% Overvalued On Buyback News",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/argan-agx-stock-may-30-170722072.html",
-      "published": "2026-12-20T17:07:22Z"
+      "title": "Micron Technology (MU) Keeps Declining. Here’s What’s Happening",
+      "publisher": "Insider Monkey",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html",
+      "published": "2026-12-30T02:38:37Z"
+    }
+  ],
+  "SOXL": [
+    {
+      "title": "SOXL Has Crashed 90% Twice Since 2021. Can Selling Long-Dated Puts Still Work?",
+      "publisher": "Barchart",
+      "link": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work",
+      "published": "2026-12-28T12:00:03Z"
+    },
+    {
+      "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/",
+      "published": "2026-12-21T17:30:00Z"
+    },
+    {
+      "title": "Binance opens USDC-settled gold, silver and chip-stock perps with up to 100x leverage",
+      "publisher": "99bitcoins",
+      "link": "https://99bitcoins.com/news/binance-usdc-tradfi-perps-gold-silver-100x/",
+      "published": "2026-12-21T09:48:09Z"
     }
   ]
 }
