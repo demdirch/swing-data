@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-30T02:56+00:00",
-  "last_bar": "2026-12-29",
+  "generated_utc": "2026-12-31T02:57+00:00",
+  "last_bar": "2026-12-30",
   "watchlist": [
     "AAPL",
     "GOOGL",
@@ -42,10 +42,9 @@
   "universe_size": 473,
   "loaded": 540,
   "failed": [],
-  "vix_term_ratio": 0.843,
-  "rsp_spy_rs_1m": -1.5,
+  "vix_term_ratio": 0.88,
+  "rsp_spy_rs_1m": -0.57,
   "news_tickers": [
-    "MU",
     "SOXL"
   ]
 }

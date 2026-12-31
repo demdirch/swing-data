@@ -1,25 +1,11 @@
 {
-  "MU": [
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-      "published": "2026-12-29T12:39:17Z"
-    },
-    {
-      "title": "The biggest stock winners of 2026",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
-      "published": "2026-12-29T14:09:32Z"
-    },
-    {
-      "title": "Micron Technology (MU) Keeps Declining. Here’s What’s Happening",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html",
-      "published": "2026-12-30T02:38:37Z"
-    }
-  ],
   "SOXL": [
+    {
+      "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html",
+      "published": "2026-12-30T14:20:53Z"
+    },
     {
       "title": "SOXL Has Crashed 90% Twice Since 2021. Can Selling Long-Dated Puts Still Work?",
       "publisher": "Barchart",
@@ -31,12 +17,6 @@
       "publisher": "24/7 Wall St.",
       "link": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/",
       "published": "2026-12-21T17:30:00Z"
-    },
-    {
-      "title": "Binance opens USDC-settled gold, silver and chip-stock perps with up to 100x leverage",
-      "publisher": "99bitcoins",
-      "link": "https://99bitcoins.com/news/binance-usdc-tradfi-perps-gold-silver-100x/",
-      "published": "2026-12-21T09:48:09Z"
     }
   ]
 }
